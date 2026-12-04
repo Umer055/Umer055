@@ -152,8 +152,6 @@ Full list with photos on the [competitions page](https://umar.faroooq.workers.de
 ---
 
 
----
-
 <p align="center">
   <sub>Open to full-time roles, security assessments and consulting · <a href="https://umar.faroooq.workers.dev/#contact">get in touch</a></sub>
 </p>
