@@ -65,7 +65,8 @@ I help organisations understand their risk, secure their cloud environments and 
 
 ### Certifications
 
-ISO/IEC 27001:2022 Information Security Associate · Google Cybersecurity Professional Certificate · LetsDefend SOC Analyst & Malware Analysis paths · Security Blue Team (Threat Hunting, OSINT, Digital Forensics, Network Analysis, Dark Web Operations) · ISC² Candidate. 20+ in total, all on my [portfolio](https://YOUR-SITE-ADDRESS/certifications.html).
+ISO/IEC 27001:2022 Information Security Associate · Google Cybersecurity Professional Certificate · LetsDefend SOC Analyst & Malware Analysis paths · Security Blue Team (Threat Hunting, OSINT, Digital Forensics, Network Analysis, Dark Web Operations) · ISC² Candidate. 20+ in total, all on my [portfolio]([https://YOUR-SITE-ADDRESS/certifications.html](https://new-portfolio.umar-farooq-sec.workers.dev/certifications)).
+ISO/IEC 27001:2022 Information Security Associate · Google Cybersecurity Professional Certificate · LetsDefend SOC Analyst & Malware Analysis paths · Security Blue Team (Threat Hunting, OSINT, Digital Forensics, Network Analysis, Dark Web Operations) · ISC² Candidate. 20+ in total, all on my [portfolio]().
 
 ---
 
