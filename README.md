@@ -151,11 +151,6 @@ Full list with photos on the [competitions page](https://umar.faroooq.workers.de
 
 ---
 
-### `> git log --stat`
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Umer055&hide_border=true&background=0b0f0e&ring=3dff94&fire=3dff94&currStreakNum=3dff94&sideNums=3dff94&currStreakLabel=c9d1cc&sideLabels=c9d1cc&dates=7d8580&stroke=1d2b25" alt="GitHub contribution streak"/>
-</p>
 
 ---
 
